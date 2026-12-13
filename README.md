@@ -11,7 +11,7 @@ npm run dev
 
 ## Refresh the Wikipedia dataset
 
-The scraper uses only titles linked from the eight listed Wikipedia genre pages. It keeps entries whose Wikipedia extracts or categories identify them as a genre, and requires at least three outgoing links to pages categorized as musicians, performers, bands, or related artist roles. It does not invent genre or artist names.
+The scraper uses only titles linked from the eight listed Wikipedia genre pages. It validates each genre against its Wikipedia lead text and categories, then extracts artist candidates from that article's lead text and infobox and verifies artist pages against Wikipedia categories and lead text. It keeps a genre only when at least three linked artist pages pass those checks. It does not invent genre or artist names. Successful API responses and article HTML are cached under `scripts/.cache/` so reruns can resume without repeating completed requests.
 
 ```sh
 python scripts/scrape-wikipedia.py

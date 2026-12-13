@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-13T21:45:02Z",
+  "source": "English Wikipedia API",
+  "sourceLists": [
+    {
+      "macro": "JAZZ",
+      "title": "List of jazz genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_jazz_genres"
+    },
+    {
+      "macro": "ELECTRONIC",
+      "title": "List of electronic music genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_electronic_music_genres"
+    },
+    {
+      "macro": "ROCK",
+      "title": "List of rock genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_rock_genres"
+    },
+    {
+      "macro": "HIP-HOP",
+      "title": "List of hip hop genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_hip_hop_genres"
+    },
+    {
+      "macro": "CLASSICAL",
+      "title": "List of classical music genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_classical_music_genres"
+    },
+    {
+      "macro": "FOLK",
+      "title": "List of folk music genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_folk_music_genres"
+    },
+    {
+      "macro": "METAL",
+      "title": "List of metal genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_metal_genres"
+    },
+    {
+      "macro": "AVANT-GARDE",
+      "title": "List of avant-garde music genres",
+      "url": "https://en.wikipedia.org/wiki/List_of_avant-garde_music_genres"
+    }
+  ],
+  "metricMethod": "Deterministic 0–100 estimates from descriptor keywords in each Wikipedia extract; not measured audio analysis.",
+  "clusters": [
+    {
+      "name": "JAZZ",
+      "x": -760,
+      "y": -280,
+      "source": "List of jazz genres"
+    },
+    {
+      "name": "ELECTRONIC",
+      "x": 620,
+      "y": -420,
+      "source": "List of electronic music genres"
+    },
+    {
+      "name": "ROCK",
+      "x": -80,
+      "y": 320,
+      "source": "List of rock genres"
+    },
+    {
+      "name": "HIP-HOP",
+      "x": 700,
+      "y": 420,
+      "source": "List of hip hop genres"
+    },
+    {
+      "name": "CLASSICAL",
+      "x": -740,
+      "y": 460,
+      "source": "List of classical music genres"
+    },
+    {
+      "name": "FOLK",
+      "x": -240,
+      "y": 760,
+      "source": "List of folk music genres"
+    },
+    {
+      "name": "METAL",
+      "x": 320,
+      "y": 80,
+      "source": "List of metal genres"
+    },
+    {
+      "name": "AVANT-GARDE",
+      "x": 180,
+      "y": -820,
+      "source": "List of avant-garde music genres"
+    }
+  ],
+  "genres": [
+    {
+      "id": "country-music",
+      "name": "Country music",
+      "parent": "CLASSICAL",
+      "x": -667.1,
+      "y": 464.2,
+      "summary": "Country music, also known as country and western or simply country, is a music genre originating from the United States. It is known for its ballads and dance tunes, identifiable by both traditional lyrics and harmonies accompanied by banjos,…",
+      "tags": [
+        "DANCE",
+        "TRADITIONAL",
+        "REGIONAL"
+      ],
+      "metrics": {
+        "TEMPO": 72,
+        "DENSITY": 55,
+        "RAW": 53,
+        "WARMTH": 67
+      },
+      "artists": [
+        "African-American music",
+        "Al Dexter",
+        "Al Hopkins",
+        "Alan Jackson",
+        "Alison Krauss"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Country_music",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/African-American_music",
+        "https://en.wikipedia.org/wiki/Al_Dexter",
+        "https://en.wikipedia.org/wiki/Al_Hopkins",
+        "https://en.wikipedia.org/wiki/Alan_Jackson",
+        "https://en.wikipedia.org/wiki/Alison_Krauss"
+      ]
+    },
+    {
+      "id": "dub-music",
+      "name": "Dub music",
+      "parent": "ELECTRONIC",
+      "x": 706.4,
+      "y": -409.8,
+      "summary": "Dub is a musical style that grew out of reggae in the late 1960s and early 1970s. It is commonly considered a subgenre of reggae, though it has developed to extend beyond that style.",
+      "tags": [
+        "ELECTRONIC",
+        "1960S IN MUSIC",
+        "DUB MUSIC"
+      ],
+      "metrics": {
+        "TEMPO": 58,
+        "DENSITY": 57,
+        "RAW": 51,
+        "WARMTH": 57
+      },
+      "artists": [
+        "Adrian Sherwood",
+        "Al Cisneros",
+        "Augustus Pablo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dub_music",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Adrian_Sherwood",
+        "https://en.wikipedia.org/wiki/Al_Cisneros",
+        "https://en.wikipedia.org/wiki/Augustus_Pablo"
+      ]
+    },
+    {
+      "id": "gangsta-rap",
+      "name": "Gangsta rap",
+      "parent": "HIP-HOP",
+      "x": 780.8,
+      "y": 425.0,
+      "summary": "Gangsta rap (also spelled gangster rap), initially called reality rap, is a subgenre of hip-hop that conveys the culture, values, and experiences of urban gangs and street hustlers, frequently discussing unpleasant realities of the world in…",
+      "tags": [
+        "VOCAL",
+        "HIP-HOP",
+        "1980S IN MUSIC"
+      ],
+      "metrics": {
+        "TEMPO": 59,
+        "DENSITY": 43,
+        "RAW": 49,
+        "WARMTH": 58
+      },
+      "artists": [
+        "50 Cent",
+        "African-American music",
+        "Baba Saad",
+        "Beastie Boys"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gangsta_rap",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/50_Cent",
+        "https://en.wikipedia.org/wiki/African-American_music",
+        "https://en.wikipedia.org/wiki/Baba_Saad",
+        "https://en.wikipedia.org/wiki/Beastie_Boys"
+      ]
+    },
+    {
+      "id": "limp-bizkit",
+      "name": "Limp Bizkit",
+      "parent": "METAL",
+      "x": 406.6,
+      "y": 87.9,
+      "summary": "Limp Bizkit is an American nu metal band from Jacksonville, Florida. Its lineup consists of lead vocalist Fred Durst, drummer John Otto, guitarist Wes Borland, and turntablist DJ Lethal.",
+      "tags": [
+        "VOCAL",
+        "METAL",
+        "AMERICAN ALTERNATIVE MET"
+      ],
+      "metrics": {
+        "TEMPO": 48,
+        "DENSITY": 55,
+        "RAW": 45,
+        "WARMTH": 55
+      },
+      "artists": [
+        "Aaron Lewis",
+        "Alanis Morissette",
+        "Backstreet Boys",
+        "Beastie Boys"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Limp_Bizkit",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Aaron_Lewis",
+        "https://en.wikipedia.org/wiki/Alanis_Morissette",
+        "https://en.wikipedia.org/wiki/Backstreet_Boys",
+        "https://en.wikipedia.org/wiki/Beastie_Boys"
+      ]
+    }
+  ]
+}
