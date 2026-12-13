@@ -14,8 +14,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-API = "https://en.wikipedia.org/w/api.php"
-USER_AGENT = "GenreIndexAtlas/1.0 (local educational project)"
+API = "https://en.m.wikipedia.org/w/api.php"
+USER_AGENT = "GenreIndexAtlas/1.0 (https://github.com/kajton/FINDMEAGENREPLEASE)"
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "src" / "data" / "genres.json"
 CACHE_DIR = ROOT / "scripts" / ".cache"
@@ -58,8 +58,8 @@ SKIP_CLASSES = {
 SKIP_TAGS = {"script", "style", "sup"}
 MAX_GENRES_PER_CLUSTER = 60
 MAX_NODES_PER_CLUSTER = 35
-ARTIST_LINK_LIMIT = 20
-REQUEST_INTERVAL = 1.25
+ARTIST_LINK_LIMIT = 80
+REQUEST_INTERVAL = 0.75
 CLUSTER_TERMS = {
     "JAZZ": r"jazz",
     "ELECTRONIC": r"electronic|electronica|techno|house music|trance music|ambient music|"
@@ -67,8 +67,8 @@ CLUSTER_TERMS = {
     "ROCK": r"rock|punk|emo|grunge|post-punk|new wave",
     "HIP-HOP": r"hip.hop|rap music",
     "CLASSICAL": r"classical|baroque|opera|orchestral|symphony|sonata|choral",
-    "FOLK": r"folk|country music|bluegrass|traditional music|roots music",
-    "METAL": r"metal music|heavy metal",
+    "FOLK": r"folk|country|bluegrass|traditional|roots music",
+    "METAL": r"metal",
     "AVANT-GARDE": r"avant.garde|experimental music|free improvisation",
 }
 TAG_RULES = [
@@ -92,6 +92,14 @@ TAG_RULES = [
     (r"popular|pop music", "POPULAR"),
 ]
 LAST_REQUEST = 0.0
+PAGE_CACHE = {}
+PAGE_CACHE_LOADED = False
+
+
+def cache_key(url):
+    return hashlib.sha256(
+        url.replace("https://en.m.wikipedia.org/", "https://en.wikipedia.org/").encode("utf-8")
+    ).hexdigest()
 
 
 class MainArticleLinks(HTMLParser):
@@ -232,7 +240,7 @@ def api(params):
     query = urllib.parse.urlencode({"format": "json", **params})
     url = f"{API}?{query}"
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_path = CACHE_DIR / (hashlib.sha256(url.encode("utf-8")).hexdigest() + ".json")
+    cache_path = CACHE_DIR / (cache_key(url) + ".json")
     if cache_path.exists():
         return json.loads(cache_path.read_text(encoding="utf-8"))
     request = urllib.request.Request(
@@ -277,8 +285,23 @@ def parse_page(title, props):
 
 
 def query_pages(titles, props):
+    global PAGE_CACHE_LOADED
+    if not PAGE_CACHE_LOADED:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        for cache_path in CACHE_DIR.glob("*.json"):
+            try:
+                cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            for page in cached.get("query", {}).get("pages", {}).values():
+                if "extract" in page and "categories" in page and "missing" not in page:
+                    PAGE_CACHE[page["title"]] = page
+        PAGE_CACHE_LOADED = True
     pages = {}
-    unique = list(dict.fromkeys(titles))
+    unique = list(dict.fromkeys(title for title in titles if title not in PAGE_CACHE))
+    for title in titles:
+        if title in PAGE_CACHE:
+            pages[title] = PAGE_CACHE[title]
     for start in range(0, len(unique), 50):
         batch = unique[start:start + 50]
         result = api({
@@ -295,6 +318,7 @@ def query_pages(titles, props):
         for page in result.get("query", {}).get("pages", {}).values():
             if "missing" not in page:
                 pages[page["title"]] = page
+                PAGE_CACHE[page["title"]] = page
     return pages
 
 
@@ -333,9 +357,9 @@ def matches_cluster(genre, macro):
 
 def article_links(title):
     global LAST_REQUEST
-    url = "https://en.wikipedia.org/api/rest_v1/page/html/" + urllib.parse.quote(title.replace(" ", "_"), safe="()_'")
+    url = "https://en.m.wikipedia.org/api/rest_v1/page/html/" + urllib.parse.quote(title.replace(" ", "_"), safe="()_'")
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_path = CACHE_DIR / (hashlib.sha256(url.encode("utf-8")).hexdigest() + ".html")
+    cache_path = CACHE_DIR / (cache_key(url) + ".html")
     if cache_path.exists():
         source = cache_path.read_text(encoding="utf-8")
     else:
@@ -544,7 +568,7 @@ def main():
         "source": "English Wikipedia API",
         "sourceLists": [
             {"macro": macro, "title": page,
-             "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(page.replace(" ", "_"))}
+             "url":              "https://en.wikipedia.org/wiki/" + urllib.parse.quote(page.replace(" ", "_"))}
             for macro, page, _ in CLUSTERS
         ],
         "metricMethod": "Deterministic 0–100 estimates from descriptor keywords in each Wikipedia extract; not measured audio analysis.",

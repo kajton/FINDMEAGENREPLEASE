@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:45:02Z",
+  "generatedAt": "2026-12-13T23:57:33Z",
   "source": "English Wikipedia API",
   "sourceLists": [
     {
@@ -96,131 +96,881 @@
   ],
   "genres": [
     {
-      "id": "country-music",
-      "name": "Country music",
+      "id": "ballade-classical-music",
+      "name": "Ballade (classical music)",
       "parent": "CLASSICAL",
-      "x": -667.1,
-      "y": 464.2,
-      "summary": "Country music, also known as country and western or simply country, is a music genre originating from the United States. It is known for its ballads and dance tunes, identifiable by both traditional lyrics and harmonies accompanied by banjos,…",
+      "x": -710.6,
+      "y": 308.2,
+      "summary": "A ballade (; French: [balad]; and Latin: ballare ,pronounced [bälˈlʲäːrɛ]) refers to a one-movement instrumental piece with lyrical and dramatic narrative qualities reminiscent of such a song setting. In 19th century romantic music, a piano…",
       "tags": [
-        "DANCE",
-        "TRADITIONAL",
-        "REGIONAL"
+        "INSTRUMENTAL",
+        "CLASSICAL",
+        "A BALLADE  FRENCH BALAD "
       ],
       "metrics": {
-        "TEMPO": 72,
-        "DENSITY": 55,
-        "RAW": 53,
-        "WARMTH": 67
+        "TEMPO": 45,
+        "DENSITY": 43,
+        "RAW": 41,
+        "WARMTH": 49
       },
       "artists": [
-        "African-American music",
-        "Al Dexter",
-        "Al Hopkins",
-        "Alan Jackson",
-        "Alison Krauss"
+        "Clara Schumann",
+        "Claude Debussy",
+        "Guillaume de Machaut",
+        "Frédéric Chopin"
       ],
-      "source": "https://en.wikipedia.org/wiki/Country_music",
+      "source": "https://en.wikipedia.org/wiki/Ballade_%28classical_music%29",
       "artistSources": [
-        "https://en.wikipedia.org/wiki/African-American_music",
-        "https://en.wikipedia.org/wiki/Al_Dexter",
-        "https://en.wikipedia.org/wiki/Al_Hopkins",
-        "https://en.wikipedia.org/wiki/Alan_Jackson",
-        "https://en.wikipedia.org/wiki/Alison_Krauss"
+        "https://en.wikipedia.org/wiki/Clara_Schumann",
+        "https://en.wikipedia.org/wiki/Claude_Debussy",
+        "https://en.wikipedia.org/wiki/Guillaume_de_Machaut",
+        "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
       ]
     },
     {
-      "id": "dub-music",
-      "name": "Dub music",
-      "parent": "ELECTRONIC",
-      "x": 706.4,
-      "y": -409.8,
-      "summary": "Dub is a musical style that grew out of reggae in the late 1960s and early 1970s. It is commonly considered a subgenre of reggae, though it has developed to extend beyond that style.",
+      "id": "barcarolle",
+      "name": "Barcarolle",
+      "parent": "CLASSICAL",
+      "x": -646.0,
+      "y": 617.9,
+      "summary": "A barcarolle ( BAR-kə-rohl; from French, also barcarole; originally, Italian barcarola or barcaruola, from barca 'boat') is a traditional folk song sung by Venetian gondoliers, or a piece of music composed in that style. In classical music, two…",
       "tags": [
-        "ELECTRONIC",
-        "1960S IN MUSIC",
-        "DUB MUSIC"
+        "TRADITIONAL",
+        "CLASSICAL",
+        "18TH-CENTURY MUSIC GENRE"
       ],
       "metrics": {
-        "TEMPO": 58,
-        "DENSITY": 57,
-        "RAW": 51,
+        "TEMPO": 52,
+        "DENSITY": 56,
+        "RAW": 41,
+        "WARMTH": 71
+      },
+      "artists": [
+        "Frédéric Chopin",
+        "Giovanni Paisiello",
+        "Carl Maria von Weber",
+        "Gioachino Rossini",
+        "Gaetano Donizetti"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Barcarolle",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+        "https://en.wikipedia.org/wiki/Giovanni_Paisiello",
+        "https://en.wikipedia.org/wiki/Carl_Maria_von_Weber",
+        "https://en.wikipedia.org/wiki/Gioachino_Rossini",
+        "https://en.wikipedia.org/wiki/Gaetano_Donizetti"
+      ]
+    },
+    {
+      "id": "chorale-prelude",
+      "name": "Chorale prelude",
+      "parent": "CLASSICAL",
+      "x": -841.6,
+      "y": 550.4,
+      "summary": "In music, a chorale prelude or chorale setting is a short liturgical composition for organ using a chorale tune as its basis. It was a predominant style of the German Baroque era and reached its culmination in the works of J.S.",
+      "tags": [
+        "VOCAL",
+        "CLASSICAL",
+        "17TH-CENTURY MUSIC GENRE"
+      ],
+      "metrics": {
+        "TEMPO": 57,
+        "DENSITY": 47,
+        "RAW": 41,
+        "WARMTH": 45
+      },
+      "artists": [
+        "Dieterich Buxtehude",
+        "Johann Pachelbel",
+        "Johannes Brahms"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chorale_prelude",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Dieterich_Buxtehude",
+        "https://en.wikipedia.org/wiki/Johann_Pachelbel",
+        "https://en.wikipedia.org/wiki/Johannes_Brahms"
+      ]
+    },
+    {
+      "id": "fugue",
+      "name": "Fugue",
+      "parent": "CLASSICAL",
+      "x": -669.0,
+      "y": 460.6,
+      "summary": "In classical music, a fugue (, from Latin fuga, meaning 'flight' or 'escape') is a contrapuntal, polyphonic compositional technique in two or more voices, built on a subject (a musical theme) that is introduced at the beginning in imitation…",
+      "tags": [
+        "HIP-HOP",
+        "CLASSICAL",
+        "CHORAL MUSIC GENRES"
+      ],
+      "metrics": {
+        "TEMPO": 46,
+        "DENSITY": 55,
+        "RAW": 48,
+        "WARMTH": 48
+      },
+      "artists": [
+        "Johann Pachelbel",
+        "Dieterich Buxtehude",
+        "Dmitri Shostakovich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fugue",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Johann_Pachelbel",
+        "https://en.wikipedia.org/wiki/Dieterich_Buxtehude",
+        "https://en.wikipedia.org/wiki/Dmitri_Shostakovich"
+      ]
+    },
+    {
+      "id": "asian-underground",
+      "name": "Asian Underground",
+      "parent": "ELECTRONIC",
+      "x": 431.9,
+      "y": -463.4,
+      "summary": "Asian underground is a term associated with South Asian diaspora musicians who blend elements of traditional South Asian music with contemporary electronic dance music. The genre originates from South Asians in the United Kingdom, so the term…",
+      "tags": [
+        "ELECTRONIC",
+        "DANCE",
+        "TRADITIONAL"
+      ],
+      "metrics": {
+        "TEMPO": 63,
+        "DENSITY": 44,
+        "RAW": 55,
         "WARMTH": 57
       },
       "artists": [
-        "Adrian Sherwood",
-        "Al Cisneros",
-        "Augustus Pablo"
+        "Apache Indian (musician)",
+        "Bally Sagoo",
+        "Jay Sean"
       ],
-      "source": "https://en.wikipedia.org/wiki/Dub_music",
+      "source": "https://en.wikipedia.org/wiki/Asian_Underground",
       "artistSources": [
-        "https://en.wikipedia.org/wiki/Adrian_Sherwood",
-        "https://en.wikipedia.org/wiki/Al_Cisneros",
-        "https://en.wikipedia.org/wiki/Augustus_Pablo"
+        "https://en.wikipedia.org/wiki/Apache_Indian_%28musician%29",
+        "https://en.wikipedia.org/wiki/Bally_Sagoo",
+        "https://en.wikipedia.org/wiki/Jay_Sean"
       ]
     },
     {
-      "id": "gangsta-rap",
-      "name": "Gangsta rap",
-      "parent": "HIP-HOP",
-      "x": 780.8,
-      "y": 425.0,
-      "summary": "Gangsta rap (also spelled gangster rap), initially called reality rap, is a subgenre of hip-hop that conveys the culture, values, and experiences of urban gangs and street hustlers, frequently discussing unpleasant realities of the world in…",
+      "id": "boogie-genre",
+      "name": "Boogie (genre)",
+      "parent": "ELECTRONIC",
+      "x": 649.8,
+      "y": -575.8,
+      "summary": "Boogie (sometimes called post-disco and electro-funk) is a rhythm and blues genre of electronic dance music with close ties to the post-disco style, that first emerged in the United States during the late 1970s to mid-1980s. The sound of boogie…",
       "tags": [
-        "VOCAL",
-        "HIP-HOP",
+        "ELECTRONIC",
+        "DANCE",
+        "RHYTHMIC"
+      ],
+      "metrics": {
+        "TEMPO": 72,
+        "DENSITY": 48,
+        "RAW": 47,
+        "WARMTH": 29
+      },
+      "artists": [
+        "George Benson",
+        "Kraftwerk",
+        "Gary Numan",
+        "George Clinton (funk musician)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Boogie_%28genre%29",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/George_Benson",
+        "https://en.wikipedia.org/wiki/Kraftwerk",
+        "https://en.wikipedia.org/wiki/Gary_Numan",
+        "https://en.wikipedia.org/wiki/George_Clinton_%28funk_musician%29"
+      ]
+    },
+    {
+      "id": "electro-music",
+      "name": "Electro (music)",
+      "parent": "ELECTRONIC",
+      "x": 690.9,
+      "y": -417.0,
+      "summary": "Electro (also known as electro-funk, and sometimes referred to as electro-pop) is a genre of electronic dance music that emerged in the early 1980s. It is defined by the prominent use of the Roland TR-808 drum machine, and draws direct influence…",
+      "tags": [
+        "ELECTRONIC",
+        "DANCE",
+        "ELECTRO ALSO KNOWN AS EL"
+      ],
+      "metrics": {
+        "TEMPO": 69,
+        "DENSITY": 56,
+        "RAW": 70,
+        "WARMTH": 36
+      },
+      "artists": [
+        "Kraftwerk",
+        "Gary Numan",
+        "George Clinton (funk musician)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Electro_%28music%29",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Kraftwerk",
+        "https://en.wikipedia.org/wiki/Gary_Numan",
+        "https://en.wikipedia.org/wiki/George_Clinton_%28funk_musician%29"
+      ]
+    },
+    {
+      "id": "electropop",
+      "name": "Electropop",
+      "parent": "ELECTRONIC",
+      "x": 713.3,
+      "y": -278.2,
+      "summary": "Electropop is a popular music fusion genre combining elements of the electronic and pop styles. Electropop has been described as a variant of synth-pop with emphasis on a hard electronic sound.",
+      "tags": [
+        "ELECTRONIC",
+        "POPULAR",
         "1980S IN MUSIC"
       ],
       "metrics": {
-        "TEMPO": 59,
-        "DENSITY": 43,
-        "RAW": 49,
-        "WARMTH": 58
+        "TEMPO": 55,
+        "DENSITY": 47,
+        "RAW": 43,
+        "WARMTH": 38
       },
       "artists": [
-        "50 Cent",
-        "African-American music",
-        "Baba Saad",
-        "Beastie Boys"
+        "Depeche Mode",
+        "Kraftwerk",
+        "Britney Spears"
       ],
-      "source": "https://en.wikipedia.org/wiki/Gangsta_rap",
+      "source": "https://en.wikipedia.org/wiki/Electropop",
       "artistSources": [
-        "https://en.wikipedia.org/wiki/50_Cent",
-        "https://en.wikipedia.org/wiki/African-American_music",
-        "https://en.wikipedia.org/wiki/Baba_Saad",
-        "https://en.wikipedia.org/wiki/Beastie_Boys"
+        "https://en.wikipedia.org/wiki/Depeche_Mode",
+        "https://en.wikipedia.org/wiki/Kraftwerk",
+        "https://en.wikipedia.org/wiki/Britney_Spears"
       ]
     },
     {
-      "id": "limp-bizkit",
-      "name": "Limp Bizkit",
-      "parent": "METAL",
-      "x": 406.6,
-      "y": 87.9,
-      "summary": "Limp Bizkit is an American nu metal band from Jacksonville, Florida. Its lineup consists of lead vocalist Fred Durst, drummer John Otto, guitarist Wes Borland, and turntablist DJ Lethal.",
+      "id": "eurodisco",
+      "name": "Eurodisco",
+      "parent": "ELECTRONIC",
+      "x": 522.9,
+      "y": -335.1,
+      "summary": "Eurodisco (also spelled as Euro disco) is a genre of electronic dance music that evolved from disco in the middle 1970s. The term \"Eurodisco\" first appeared in magazines geared towards popular music and was used by the UK magazine Blues & Soul to…",
       "tags": [
-        "VOCAL",
-        "METAL",
-        "AMERICAN ALTERNATIVE MET"
+        "ELECTRONIC",
+        "DANCE",
+        "POPULAR"
       ],
       "metrics": {
-        "TEMPO": 48,
-        "DENSITY": 55,
-        "RAW": 45,
-        "WARMTH": 55
+        "TEMPO": 68,
+        "DENSITY": 50,
+        "RAW": 48,
+        "WARMTH": 27
       },
       "artists": [
-        "Aaron Lewis",
-        "Alanis Morissette",
-        "Backstreet Boys",
-        "Beastie Boys"
+        "Boney M.",
+        "Dschinghis Khan",
+        "Giorgio Moroder",
+        "Donna Summer",
+        "Dalida"
       ],
-      "source": "https://en.wikipedia.org/wiki/Limp_Bizkit",
+      "source": "https://en.wikipedia.org/wiki/Eurodisco",
       "artistSources": [
-        "https://en.wikipedia.org/wiki/Aaron_Lewis",
-        "https://en.wikipedia.org/wiki/Alanis_Morissette",
-        "https://en.wikipedia.org/wiki/Backstreet_Boys",
-        "https://en.wikipedia.org/wiki/Beastie_Boys"
+        "https://en.wikipedia.org/wiki/Boney_M.",
+        "https://en.wikipedia.org/wiki/Dschinghis_Khan",
+        "https://en.wikipedia.org/wiki/Giorgio_Moroder",
+        "https://en.wikipedia.org/wiki/Donna_Summer",
+        "https://en.wikipedia.org/wiki/Dalida"
+      ]
+    },
+    {
+      "id": "hauntology-music",
+      "name": "Hauntology (music)",
+      "parent": "ELECTRONIC",
+      "x": 798.4,
+      "y": -533.5,
+      "summary": "Hauntology is a music genre, movement or a loosely defined stylistic feature that evokes cultural memory and aesthetics of the past. It developed in the 2000s primarily among British electronic musicians, and typically draws on mid-century…",
+      "tags": [
+        "ELECTRONIC",
+        "2000S IN MUSIC",
+        "21ST-CENTURY MUSIC GENRE"
+      ],
+      "metrics": {
+        "TEMPO": 51,
+        "DENSITY": 52,
+        "RAW": 62,
+        "WARMTH": 37
+      },
+      "artists": [
+        "Burial (musician)",
+        "Belbury Poly",
+        "Broadcast (band)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hauntology_%28music%29",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Burial_%28musician%29",
+        "https://en.wikipedia.org/wiki/Belbury_Poly",
+        "https://en.wikipedia.org/wiki/Broadcast_%28band%29"
+      ]
+    },
+    {
+      "id": "golden-age-hip-hop",
+      "name": "Golden age hip-hop",
+      "parent": "HIP-HOP",
+      "x": 769.8,
+      "y": 425.1,
+      "summary": "Golden age hip-hop refers to hip-hop music created from roughly the late 1980s to the mid-1990s, building on the genre's advances of the mid-1980s. The golden age is characterized by its diversity, quality, innovation, and influence on overall…",
+      "tags": [
+        "HIP-HOP",
+        "1980S IN MUSIC",
+        "1990S IN MUSIC"
+      ],
+      "metrics": {
+        "TEMPO": 50,
+        "DENSITY": 43,
+        "RAW": 41,
+        "WARMTH": 56
+      },
+      "artists": [
+        "Beastie Boys",
+        "Eric B. & Rakim",
+        "De La Soul",
+        "Big Daddy Kane",
+        "A Tribe Called Quest"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Golden_age_hip-hop",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Beastie_Boys",
+        "https://en.wikipedia.org/wiki/Eric_B._%26_Rakim",
+        "https://en.wikipedia.org/wiki/De_La_Soul",
+        "https://en.wikipedia.org/wiki/Big_Daddy_Kane",
+        "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
+      ]
+    },
+    {
+      "id": "punk-jazz",
+      "name": "Punk jazz",
+      "parent": "JAZZ",
+      "x": -681.4,
+      "y": -272.5,
+      "summary": "Punk jazz is a genre of music that combines elements of jazz, especially improvisation, with the instrumentation and performance style of punk rock. The term was first used to describe James Chance and the Contortions' 1979 album Buy.",
+      "tags": [
+        "IMPROVISED",
+        "JAZZ",
+        "ROCK"
+      ],
+      "metrics": {
+        "TEMPO": 67,
+        "DENSITY": 55,
+        "RAW": 45,
+        "WARMTH": 50
+      },
+      "artists": [
+        "Bill Laswell",
+        "Bad Brains",
+        "Albert Ayler",
+        "Henry Rollins"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Punk_jazz",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Bill_Laswell",
+        "https://en.wikipedia.org/wiki/Bad_Brains",
+        "https://en.wikipedia.org/wiki/Albert_Ayler",
+        "https://en.wikipedia.org/wiki/Henry_Rollins"
+      ]
+    },
+    {
+      "id": "alternative-metal",
+      "name": "Alternative metal",
+      "parent": "METAL",
+      "x": 399.9,
+      "y": 84.5,
+      "summary": "Alternative metal (also known as alt-metal) is a genre of heavy metal music that combines heavy metal with influences from alternative rock and other genres not normally associated with metal. Alternative metal bands are often characterized by…",
+      "tags": [
+        "DISTORTED",
+        "ROCK",
+        "METAL"
+      ],
+      "metrics": {
+        "TEMPO": 59,
+        "DENSITY": 74,
+        "RAW": 65,
+        "WARMTH": 57
+      },
+      "artists": [
+        "Bad Brains",
+        "Helmet (band)",
+        "Alice in Chains",
+        "Kyuss"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alternative_metal",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Bad_Brains",
+        "https://en.wikipedia.org/wiki/Helmet_%28band%29",
+        "https://en.wikipedia.org/wiki/Alice_in_Chains",
+        "https://en.wikipedia.org/wiki/Kyuss"
+      ]
+    },
+    {
+      "id": "bay-area-thrash-metal",
+      "name": "Bay Area thrash metal",
+      "parent": "METAL",
+      "x": 129.0,
+      "y": 31.6,
+      "summary": "Bay Area thrash metal (also known as Bay Area thrash) referred to a steady following of heavy metal bands in the 1980s who formed and gained international status in the San Francisco Bay Area in California. Along with Central Florida, the scene…",
+      "tags": [
+        "DISTORTED",
+        "METAL",
+        "REGIONAL"
+      ],
+      "metrics": {
+        "TEMPO": 53,
+        "DENSITY": 73,
+        "RAW": 64,
+        "WARMTH": 50
+      },
+      "artists": [
+        "Kirk Hammett",
+        "Cliff Burton",
+        "James Hetfield",
+        "Dave Mustaine"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bay_Area_thrash_metal",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Kirk_Hammett",
+        "https://en.wikipedia.org/wiki/Cliff_Burton",
+        "https://en.wikipedia.org/wiki/James_Hetfield",
+        "https://en.wikipedia.org/wiki/Dave_Mustaine"
+      ]
+    },
+    {
+      "id": "deep-purple",
+      "name": "Deep Purple",
+      "parent": "METAL",
+      "x": 229.5,
+      "y": -130.2,
+      "summary": "Deep Purple are an English rock band formed in London in 1968. They are considered to be among the pioneers of heavy metal and modern hard rock, although their musical style has varied throughout their career.",
+      "tags": [
+        "DISTORTED",
+        "ROCK",
+        "METAL"
+      ],
+      "metrics": {
+        "TEMPO": 57,
+        "DENSITY": 68,
+        "RAW": 72,
+        "WARMTH": 57
+      },
+      "artists": [
+        "Led Zeppelin",
+        "Black Sabbath",
+        "Whitesnake",
+        "Gillan (band)",
+        "Rod Evans"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Deep_Purple",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Led_Zeppelin",
+        "https://en.wikipedia.org/wiki/Black_Sabbath",
+        "https://en.wikipedia.org/wiki/Whitesnake",
+        "https://en.wikipedia.org/wiki/Gillan_%28band%29",
+        "https://en.wikipedia.org/wiki/Rod_Evans"
+      ]
+    },
+    {
+      "id": "early-norwegian-black-metal-scene",
+      "name": "Early Norwegian black metal scene",
+      "parent": "METAL",
+      "x": 504.2,
+      "y": -15.5,
+      "summary": "The early Norwegian black metal scene of the 1990s is credited with shaping the modern black metal genre and producing some of the most acclaimed and influential artists in extreme metal. The scene had a distinct ethos, and its core members…",
+      "tags": [
+        "METAL",
+        "1990S IN NORWEGIAN MUSIC",
+        "BLACK METAL"
+      ],
+      "metrics": {
+        "TEMPO": 49,
+        "DENSITY": 52,
+        "RAW": 53,
+        "WARMTH": 59
+      },
+      "artists": [
+        "Hellhammer",
+        "Bathory (band)",
+        "Kiss (band)",
+        "Alice Cooper"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Early_Norwegian_black_metal_scene",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Hellhammer",
+        "https://en.wikipedia.org/wiki/Bathory_%28band%29",
+        "https://en.wikipedia.org/wiki/Kiss_%28band%29",
+        "https://en.wikipedia.org/wiki/Alice_Cooper"
+      ]
+    },
+    {
+      "id": "electric-wizard",
+      "name": "Electric Wizard",
+      "parent": "METAL",
+      "x": 260.6,
+      "y": 282.1,
+      "summary": "Electric Wizard are an English doom/stoner metal band from Dorset. Formed in 1988 under the name Lord of Putrefaction, the band have recorded nine studio albums, two of which have been considered genre landmarks: Come My Fanatics… (1997) and…",
+      "tags": [
+        "METAL",
+        "ENGLISH DOOM METAL MUSIC",
+        "ENGLISH MUSICAL QUARTETS"
+      ],
+      "metrics": {
+        "TEMPO": 51,
+        "DENSITY": 57,
+        "RAW": 41,
+        "WARMTH": 52
+      },
+      "artists": [
+        "Black Sabbath",
+        "The Wizard (Black Sabbath song)",
+        "Orange Goblin"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Electric_Wizard",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Black_Sabbath",
+        "https://en.wikipedia.org/wiki/The_Wizard_%28Black_Sabbath_song%29",
+        "https://en.wikipedia.org/wiki/Orange_Goblin"
+      ]
+    },
+    {
+      "id": "extreme-metal",
+      "name": "Extreme metal",
+      "parent": "METAL",
+      "x": 423.6,
+      "y": 226.9,
+      "summary": "Extreme metal is a loosely defined umbrella term for a number of related heavy metal music subgenres that have developed since the early 1980s. It has been defined as a \"cluster of metal subgenres characterized by sonic, verbal, and visual…",
+      "tags": [
+        "DISTORTED",
+        "METAL",
+        "EXTREME METAL"
+      ],
+      "metrics": {
+        "TEMPO": 57,
+        "DENSITY": 75,
+        "RAW": 71,
+        "WARMTH": 53
+      },
+      "artists": [
+        "Bathory (band)",
+        "Hellhammer",
+        "Celtic Frost"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Extreme_metal",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Bathory_%28band%29",
+        "https://en.wikipedia.org/wiki/Hellhammer",
+        "https://en.wikipedia.org/wiki/Celtic_Frost"
+      ]
+    },
+    {
+      "id": "glam-metal",
+      "name": "Glam metal",
+      "parent": "METAL",
+      "x": 218.5,
+      "y": 169.0,
+      "summary": "Glam metal is a subgenre of heavy metal that features pop-influenced hooks and guitar riffs, upbeat rock anthems, and slow power ballads. It borrows heavily from the fashion and image of 1970s glam rock.",
+      "tags": [
+        "RHYTHMIC",
+        "DISTORTED",
+        "ROCK"
+      ],
+      "metrics": {
+        "TEMPO": 27,
+        "DENSITY": 69,
+        "RAW": 62,
+        "WARMTH": 45
+      },
+      "artists": [
+        "Aerosmith",
+        "Kiss (band)",
+        "Cheap Trick",
+        "Boston (band)",
+        "Alice Cooper"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Glam_metal",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Aerosmith",
+        "https://en.wikipedia.org/wiki/Kiss_%28band%29",
+        "https://en.wikipedia.org/wiki/Cheap_Trick",
+        "https://en.wikipedia.org/wiki/Boston_%28band%29",
+        "https://en.wikipedia.org/wiki/Alice_Cooper"
+      ]
+    },
+    {
+      "id": "gothic-metal",
+      "name": "Gothic metal",
+      "parent": "METAL",
+      "x": 337.5,
+      "y": -81.7,
+      "summary": "Gothic metal (or goth metal) is a fusion genre combining the aggression of heavy metal with the dark atmospheres of gothic rock. The music of gothic metal is diverse with bands known to adopt the gothic approach to different styles of heavy metal…",
+      "tags": [
+        "DISTORTED",
+        "ATMOSPHERIC",
+        "ROCK"
+      ],
+      "metrics": {
+        "TEMPO": 54,
+        "DENSITY": 67,
+        "RAW": 59,
+        "WARMTH": 45
+      },
+      "artists": [
+        "Lacrimosa (band)",
+        "Lake of Tears",
+        "Cradle of Filth"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gothic_metal",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Lacrimosa_%28band%29",
+        "https://en.wikipedia.org/wiki/Lake_of_Tears",
+        "https://en.wikipedia.org/wiki/Cradle_of_Filth"
+      ]
+    },
+    {
+      "id": "afro-punk",
+      "name": "Afro-punk",
+      "parent": "ROCK",
+      "x": -54.9,
+      "y": 154.3,
+      "summary": "Afro-punk (sometimes spelled Afro Punk, Afropunk or AfroPunk) is a subculture associated with black people's participation in punk music and the punk subculture. Black musicians have participated in punk music since the genre's origins in the…",
+      "tags": [
+        "ROCK",
+        "21ST-CENTURY MUSIC GENRE",
+        "AFRICAN-AMERICAN MUSIC"
+      ],
+      "metrics": {
+        "TEMPO": 75,
+        "DENSITY": 57,
+        "RAW": 48,
+        "WARMTH": 57
+      },
+      "artists": [
+        "Erykah Badu",
+        "Bad Brains",
+        "Dead Kennedys"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Afro-punk",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Erykah_Badu",
+        "https://en.wikipedia.org/wiki/Bad_Brains",
+        "https://en.wikipedia.org/wiki/Dead_Kennedys"
+      ]
+    },
+    {
+      "id": "art-punk",
+      "name": "Art punk",
+      "parent": "ROCK",
+      "x": 29.6,
+      "y": 467.5,
+      "summary": "Art punk is a subgenre of punk rock influenced by art school culture in which artists go beyond the genre's rudimentary three-chord garage rock conventions, incorporating more complex song structures, esoteric influences and a more sophisticated…",
+      "tags": [
+        "ROCK",
+        "ART PUNK IS A SUBGENRE O",
+        "PUNK"
+      ],
+      "metrics": {
+        "TEMPO": 63,
+        "DENSITY": 48,
+        "RAW": 52,
+        "WARMTH": 47
+      },
+      "artists": [
+        "Devo",
+        "Bryan Ferry",
+        "David Bowie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Art_punk",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Devo",
+        "https://en.wikipedia.org/wiki/Bryan_Ferry",
+        "https://en.wikipedia.org/wiki/David_Bowie"
+      ]
+    },
+    {
+      "id": "baggy",
+      "name": "Baggy",
+      "parent": "ROCK",
+      "x": -184.9,
+      "y": 412.8,
+      "summary": "Baggy is a British alternative dance genre popular in the late 1980s and early 1990s, and generally associated with the Northern UK's Madchester scene. The style saw alternative rock bands draw influence from psychedelia as well as dance music.",
+      "tags": [
+        "DANCE",
+        "ROCK",
+        "POPULAR"
+      ],
+      "metrics": {
+        "TEMPO": 74,
+        "DENSITY": 54,
+        "RAW": 59,
+        "WARMTH": 46
+      },
+      "artists": [
+        "Clyde Stubblefield",
+        "Funky Drummer",
+        "Happy Mondays"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Baggy",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Clyde_Stubblefield",
+        "https://en.wikipedia.org/wiki/Funky_Drummer",
+        "https://en.wikipedia.org/wiki/Happy_Mondays"
+      ]
+    },
+    {
+      "id": "cello-rock",
+      "name": "Cello rock",
+      "parent": "ROCK",
+      "x": -275.6,
+      "y": 278.5,
+      "summary": "Cello rock is a subgenre of rock music characterized by the use of cellos (as well as other bowed string instruments such as the violin and viola) as primary instruments, alongside or in place of more traditional rock instruments such as electric…",
+      "tags": [
+        "TRADITIONAL",
+        "ROCK",
+        "20TH-CENTURY MUSIC GENRE"
+      ],
+      "metrics": {
+        "TEMPO": 55,
+        "DENSITY": 46,
+        "RAW": 55,
+        "WARMTH": 75
+      },
+      "artists": [
+        "Electric Light Orchestra",
+        "Jeff Lynne",
+        "AC/DC"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cello_rock",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Electric_Light_Orchestra",
+        "https://en.wikipedia.org/wiki/Jeff_Lynne",
+        "https://en.wikipedia.org/wiki/AC/DC"
+      ]
+    },
+    {
+      "id": "chamber-pop",
+      "name": "Chamber pop",
+      "parent": "ROCK",
+      "x": 100.6,
+      "y": 230.8,
+      "summary": "Chamber pop (also called baroque pop and sometimes conflated with orchestral pop or symphonic pop) is a music genre that combines rock music with the intricate use of strings, horns, piano, and vocal harmonies, and other components drawn from the…",
+      "tags": [
+        "VOCAL",
+        "ROCK",
+        "CLASSICAL"
+      ],
+      "metrics": {
+        "TEMPO": 47,
+        "DENSITY": 73,
+        "RAW": 72,
+        "WARMTH": 52
+      },
+      "artists": [
+        "Burt Bacharach",
+        "Henry Mancini",
+        "Brian Wilson",
+        "Donovan"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chamber_pop",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Burt_Bacharach",
+        "https://en.wikipedia.org/wiki/Henry_Mancini",
+        "https://en.wikipedia.org/wiki/Brian_Wilson",
+        "https://en.wikipedia.org/wiki/Donovan"
+      ]
+    },
+    {
+      "id": "dance-rock",
+      "name": "Dance-rock",
+      "parent": "ROCK",
+      "x": 0.7,
+      "y": 327.0,
+      "summary": "Dance-rock is a dance-infused genre of rock music. It is a post-disco genre connected with pop rock and new wave with fewer rhythm and blues influences.",
+      "tags": [
+        "DANCE",
+        "RHYTHMIC",
+        "ROCK"
+      ],
+      "metrics": {
+        "TEMPO": 69,
+        "DENSITY": 50,
+        "RAW": 51,
+        "WARMTH": 48
+      },
+      "artists": [
+        "David Bowie",
+        "Duran Duran",
+        "Depeche Mode",
+        "Devo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dance-rock",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/David_Bowie",
+        "https://en.wikipedia.org/wiki/Duran_Duran",
+        "https://en.wikipedia.org/wiki/Depeche_Mode",
+        "https://en.wikipedia.org/wiki/Devo"
+      ]
+    },
+    {
+      "id": "geek-rock",
+      "name": "Geek rock",
+      "parent": "ROCK",
+      "x": -155.0,
+      "y": 524.3,
+      "summary": "Geek rock (also known as nerd rock) is a subgenre of alternative rock that draws influences from indie rock, college rock and nerd music. Characterized by traditional rock instrumentation combined with synthesizers, unusual instruments and song…",
+      "tags": [
+        "ELECTRONIC",
+        "TRADITIONAL",
+        "ROCK"
+      ],
+      "metrics": {
+        "TEMPO": 58,
+        "DENSITY": 47,
+        "RAW": 59,
+        "WARMTH": 71
+      },
+      "artists": [
+        "Frank Zappa",
+        "Jonathan Richman",
+        "Devo",
+        "Elvis Costello"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Geek_rock",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Frank_Zappa",
+        "https://en.wikipedia.org/wiki/Jonathan_Richman",
+        "https://en.wikipedia.org/wiki/Devo",
+        "https://en.wikipedia.org/wiki/Elvis_Costello"
+      ]
+    },
+    {
+      "id": "mathcore",
+      "name": "Mathcore",
+      "parent": "ROCK",
+      "x": -181.6,
+      "y": 106.1,
+      "summary": "Mathcore is a subgenre of hardcore punk and metalcore that developed during the 1990s, influenced by post-hardcore, extreme metal and math rock. The genre features complex and variable rhythms with songs featuring irregular time signatures,…",
+      "tags": [
+        "RHYTHMIC",
+        "DISTORTED",
+        "ROCK"
+      ],
+      "metrics": {
+        "TEMPO": 72,
+        "DENSITY": 46,
+        "RAW": 47,
+        "WARMTH": 48
+      },
+      "artists": [
+        "Dazzling Killmen",
+        "Craw (band)",
+        "Converge (band)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mathcore",
+      "artistSources": [
+        "https://en.wikipedia.org/wiki/Dazzling_Killmen",
+        "https://en.wikipedia.org/wiki/Craw_%28band%29",
+        "https://en.wikipedia.org/wiki/Converge_%28band%29"
       ]
     }
   ]
