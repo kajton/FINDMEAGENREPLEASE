@@ -11,6 +11,10 @@ npm install
 npm run dev
 ```
 
+## Deploy to GitHub Pages
+
+The GitHub Pages source must be set to **GitHub Actions** in the repository's Pages settings. The workflow builds the app and deploys `dist/` on every push to `main`.
+
 ## Refresh the Wikipedia dataset
 
 The scraper uses only titles linked from the eight listed Wikipedia genre pages. It validates each genre against its Wikipedia lead text and categories, then extracts artist candidates from that article's lead text and infobox and verifies artist pages against Wikipedia categories and lead text. It keeps a genre only when at least three linked artist pages pass those checks. It does not invent genre or artist names. Successful API responses and article HTML are cached under `scripts/.cache/` so reruns can resume without repeating completed requests.
