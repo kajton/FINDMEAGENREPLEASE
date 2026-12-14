@@ -1,5 +1,7 @@
 # Genre Index
 
+https://kajton.github.io/FINDMEAGENREPLEASE/
+
 A monochrome cartographic index of music genres sourced from English Wikipedia.
 
 ## Run locally
