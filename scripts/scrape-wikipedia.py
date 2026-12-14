@@ -50,6 +50,7 @@ ARTIST_ROLE = re.compile(
     r"drummer|pianist|keyboardist|instrumentalist|DJ)\b",
     re.I,
 )
+NON_ARTIST_PAGES = {"musical ensemble", "musical group", "music group", "band (music)"}
 SKIP_CLASSES = {
     "ambox", "catlinks", "hatnote", "metadata", "mw-editsection",
     "mw-references-wrap", "navbox", "portal", "reference",
@@ -393,10 +394,16 @@ def article_links(title):
 
 
 def is_artist(page):
+    title = page.get("title", "").casefold()
+    if title in NON_ARTIST_PAGES:
+        return False
     categories = page.get("categories", [])
+    lead = page.get("extract", "")[:450]
+    if re.match(r"^\s*(?:a|an)\s+(?:musical\s+)?(?:ensemble|group|band)\b", lead, re.I):
+        return False
     return (
         any(ARTIST_CATEGORY.search(category.get("title", "")) for category in categories)
-        and bool(ARTIST_ROLE.search(page.get("extract", "")[:450]))
+        and bool(ARTIST_ROLE.search(lead))
     )
 
 

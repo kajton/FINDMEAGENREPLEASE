@@ -9,7 +9,6 @@ import {
   type ChangeEvent,
   type ForwardedRef,
   type PointerEvent as ReactPointerEvent,
-  type WheelEvent as ReactWheelEvent,
 } from "react";
 import rawDataset from "./data/genres.json";
 import type { Cluster, Genre, GenreDataset, MetricName } from "./types";
@@ -64,6 +63,28 @@ function MapCanvas({ genres, clusters, selectedId, onSelect, onCursor, onScale }
       onScale(camera.current.scale);
     },
   }), [genres, onScale]);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const handleWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      const bounds = canvas.getBoundingClientRect();
+      const before = camera.current.scale;
+      const after = Math.min(3.2, Math.max(0.18, before * Math.exp(-event.deltaY * 0.001)));
+      const point = {
+        x: camera.current.x + (event.clientX - bounds.left - bounds.width / 2) / before,
+        y: camera.current.y + (event.clientY - bounds.top - bounds.height / 2) / before,
+      };
+      camera.current.x = point.x - (point.x - camera.current.x) * (before / after);
+      camera.current.y = point.y - (point.y - camera.current.y) * (before / after);
+      camera.current.scale = after;
+      animation.current = null;
+      onScale(after);
+    };
+    canvas.addEventListener("wheel", handleWheel, { passive: false });
+    return () => canvas.removeEventListener("wheel", handleWheel);
+  }, [onScale]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -287,22 +308,6 @@ function MapCanvas({ genres, clusters, selectedId, onSelect, onCursor, onScale }
     }
   };
 
-  const handleWheel = (event: ReactWheelEvent<HTMLCanvasElement>) => {
-    event.preventDefault();
-    const bounds = event.currentTarget.getBoundingClientRect();
-    const before = camera.current.scale;
-    const after = Math.min(3.2, Math.max(0.18, before * Math.exp(-event.deltaY * 0.001)));
-    const point = {
-      x: camera.current.x + (event.clientX - bounds.left - bounds.width / 2) / before,
-      y: camera.current.y + (event.clientY - bounds.top - bounds.height / 2) / before,
-    };
-    camera.current.x = point.x - (point.x - camera.current.x) * (before / after);
-    camera.current.y = point.y - (point.y - camera.current.y) * (before / after);
-    camera.current.scale = after;
-    animation.current = null;
-    onScale(after);
-  };
-
   return (
     <canvas
       ref={canvasRef}
@@ -318,7 +323,6 @@ function MapCanvas({ genres, clusters, selectedId, onSelect, onCursor, onScale }
           setHoveredId("");
         }
       }}
-      onWheel={handleWheel}
     />
   );
 }
